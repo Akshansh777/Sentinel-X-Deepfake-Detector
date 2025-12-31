@@ -29,7 +29,7 @@ Sentinel-X is an **offline-first, edge-native autonomous agent** designed for fi
 ## 🚀 Installation & Setup
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/Sentinel-X-Deepfake-Detector.git](https://github.com/your-username/Sentinel-X-Deepfake-Detector.git)
+   git clone [https://github.com/akshansh777/Sentinel-X-Deepfake-Detector.git](https://github.com/akshansh777/Sentinel-X-Deepfake-Detector.git)
    cd Sentinel-X-Deepfake-Detector
 Install Dependencies:
 
@@ -62,5 +62,6 @@ Action: UI Alert / Screen Lock.
 [ ] Android App Wrapper (Flutter)
 
 [ ] Field Testing
+
 
 Built for the e-Raksha Hackathon 2026 | Team Sentinel

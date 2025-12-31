@@ -1,0 +1,9 @@
+```text
+tensorflow-cpu==2.14.0
+opencv-python-headless==4.8.0
+numpy==1.24.3
+librosa==0.10.1
+scikit-learn==1.3.0
+pillow==10.0.0
+fastapi==0.103.0
+onnxruntime==1.16.0
